@@ -1,0 +1,227 @@
+<!doctype html>
+<head>
+	<title>
+	Registration Form
+	</title>
+</head>
+<body>
+	<form action="">
+		<div class="section">
+			<table border="1" align='center' cellpadding="10" style="border-collapse: collapse;">
+			<thead>
+				<tr>
+					<th colspan="2">PersonalDetails</th>
+				</tr>
+			</thead>
+				<tr>
+					<td>
+						<label for="fname">First Name: </label>
+					</td>
+					<td>
+						<input type="text" name='fname' id='fname' placeholder="Enter First Name" required/>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<label for="lname">Last Name: </label>
+					</td>
+					<td>
+						<input type="text" name="lname" id="lname" placeholder="Enter Last Name" required/>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<label for="email">Email Id: </label>
+					</td>
+					<td>
+						<input type='email' name="email" id="email" placeholder="Enter Your email ID" required/>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<label for="phone">Phone Number: </label>
+					</td>
+					<td>
+						<input type='tel' placeholder="Enter contact number" maxLength="10" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required/>
+					</td>
+				</tr>
+			<thead>			
+				<tr><th colspan=2>Account Details</th></tr>
+			</thead>
+				<tr>
+					<td>
+						<label for="uname">Username: </label>
+					</td>
+					<td>
+						<input type='text' name='uname' id='uname' placeholder="Enter User Name" />
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<label for="passwd">Password: </label>
+					</td>
+					<td>
+						<input type="password" name="passwd" id="passwd" placeholder="Enter Password" required/>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<label for="passwd1">Confirm Password: </label>
+					</td>
+					<td>
+						<input type="password" name="passwd1" id="passwd1" placeholder="Confirm Password" required/>
+					</td>
+				</tr>
+			<thead>
+				<tr><th colspan=2>Address Details</th></tr>
+			</thead>
+				<tr>
+					<td>
+						<label for="address1">Address Line 1: </label>
+					</td>
+					<td>
+						<input type="text" name="address1" id="address1" placeholder="Enter Address" required>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<label for="address2">Address Line 2: </label>
+					</td>
+					<td>
+						<input type="text" name="address2" id="address2" placeholder="Enter Address" required>
+					</td>
+				</tr>
+
+				<tr>
+					<td>
+						<label for="state">State: </label>
+					</td>
+					<td>
+						<select type="select" name="sate" id="state">
+							<option value="Telangana">Telangana</option>
+							<option value="Delhi">Delhi</option>
+							<option value="Karnatka">Karnatka</option>
+							<option value="Krypton">Krypton</option>
+							</select>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<label for="state">ZIP Code: </label>
+					</td>
+					<td>
+						<input type="number" placeholder="Enter Zip Code" maxlength="5" required/>
+					</td>
+				</tr>
+
+
+			<thead>
+				<tr><th colspan=2>Preferences</th></tr>
+			</thead>
+				<tr>
+					<td>
+						<label for="gender">Gender:</label>
+					</td>
+					<td>
+						<input type='radio' name="gender" value="male" required/>
+						<label for="gender" >Male</label>
+						
+						<input type='radio' name="gender" value="female" required/>
+						<label for="gender">Female</label>
+						
+						<input type='radio' name="gender" value="other" required/>
+						<label for="gender">Other</label>
+
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<label for="newsletter">Subscribe Newsletter:</label>
+					</td>
+					<td>
+						<input type="checkbox" name="newsletter" id="newsletter" value="yes" required/>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<label for="bio">Short Bio:</label>
+					</td>
+					<td>
+						<textarea name="bio" id="bio" cols=30 rows=3 placeholder="Tell us about yourself.." required></textarea>
+					</td>
+				</tr>
+				<tr>
+					<td colspan=2 align="center">
+						<input type="checkbox" name="agreeTC" required/>
+						<label for="agreeTC">I Agree to Terms & Conditions</label>
+					</td>
+				</tr>
+				<tr>
+					<td colspan=2 align="center">
+					<input type="submit" value="Submit">					
+					<input type="reset" value="Reset">
+					</td>	
+				</tr>
+			</table>
+			
+			<br><br><br>
+			<hr>
+			<h1 align='center'>Terms and Conditions</h1>
+			<div align='center'>
+			<iframe width="500" height="300"
+			srcdoc="
+			<h3>Terms and Conditions</h3>
+	<p>Welcome to our registation protal. By registering, you agree to the following terms and condidtions:
+		<ul>
+			<li>You must provide accurate and complete information.</li>
+			<li>Your password must be kept confidential.</li>
+			<li>We reserve the right to cancel accounts that violate our policies.</li>
+			<li>All data is processed according to our privacy policy.</li>
+			<li>Use form responsibly.</li>		
+		</ul>
+	</p>"
+			
+			></iframe>
+</div>
+		</div>
+
+	</form>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
